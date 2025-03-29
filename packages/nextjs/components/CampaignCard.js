@@ -1,4 +1,4 @@
-// frontend-development - Commit #27 - Tue Oct 21 17:03:25 CST 2025
+// integration - Commit #5 - Tue Oct 21 17:03:28 CST 2025
 // This is a simulated content change for the commit history generator
 // File: packages/nextjs/components/CampaignCard.js
 
