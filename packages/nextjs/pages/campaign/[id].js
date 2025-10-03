@@ -1,4 +1,4 @@
-// initial-setup - Commit #4 - Tue Oct 21 17:02:54 CST 2025
+// initial-setup - Commit #5 - Tue Oct 21 17:02:54 CST 2025
 // This is a simulated content change for the commit history generator
 // File: packages/nextjs/pages/campaign/[id].js
 
