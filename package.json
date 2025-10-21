@@ -1,0 +1,48 @@
+{
+  "name": "decentra-fund",
+  "version": "1.0.0",
+  "description": "A decentralized crowdfunding platform built on Ethereum blockchain",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "yarn workspace decentra-fund-nextjs dev",
+    "build": "yarn workspace decentra-fund-nextjs build",
+    "start": "yarn workspace decentra-fund-nextjs start",
+    "lint": "yarn workspace decentra-fund-nextjs lint",
+    "compile": "yarn workspace decentra-fund-hardhat compile",
+    "test": "yarn workspace decentra-fund-hardhat test",
+    "node": "yarn workspace decentra-fund-hardhat node",
+    "deploy:local": "yarn workspace decentra-fund-hardhat deploy:local",
+    "deploy:sepolia": "yarn workspace decentra-fund-hardhat deploy:sepolia",
+    "deploy:mumbai": "yarn workspace decentra-fund-hardhat deploy:mumbai",
+    "hardhat:lint": "yarn workspace decentra-fund-hardhat lint",
+    "clean": "yarn workspace decentra-fund-hardhat clean"
+  },
+  "keywords": [
+    "ethereum",
+    "blockchain",
+    "smart-contracts",
+    "web3",
+    "dapp",
+    "react",
+    "nextjs",
+    "hardhat",
+    "solidity",
+    "defi",
+    "crowdfunding"
+  ],
+  "author": "DecentraFund Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=7.0.0",
+    "yarn": ">=1.22.0"
+  },
+  "packageManager": "yarn@1.22.19",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "cross-env": "^7.0.3"
+  }
+}

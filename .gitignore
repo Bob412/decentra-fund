@@ -1,0 +1,66 @@
+# Node.js dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Hardhat files
+cache
+artifacts
+typechain
+typechain-types
+coverage
+coverage.json
+
+# Next.js build outputs
+.next
+out
+build
+dist
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Log files
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE/Editor specific files
+.idea
+.vscode
+*.swp
+*.swo
+.DS_Store
+
+# Hardhat deployment artifacts
+deployments
+
+# Gas reporter output
+gas-report.txt
+
+# Coverage directory
+coverage
+coverage.json
+
+# Typechain generated files
+typechain
+typechain-types
+
+# Solidity-coverage
+.coverage_artifacts
+.coverage_cache
+.coverage_contracts
+
+# Temp files
+.temp
+
+# Local Netlify folder
+.netlify
+
+*.sh

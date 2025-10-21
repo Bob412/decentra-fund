@@ -1,0 +1,37 @@
+{
+  "name": "decentra-fund-nextjs",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "format": "prettier --write .",
+    "analyze": "cross-env ANALYZE=true next build",
+    "export": "next build && next export"
+  },
+  "dependencies": {
+    "@heroicons/react": "^2.0.18",
+    "@rainbow-me/rainbowkit": "^1.3.0",
+    "ethers": "^6.8.1",
+    "next": "^13.5.6",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-hot-toast": "^2.4.1",
+    "viem": "^1.19.9",
+    "wagmi": "^1.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.9.0",
+    "@types/react": "^18.2.37",
+    "autoprefixer": "^10.4.16",
+    "cross-env": "^7.0.3",
+    "eslint": "^8.53.0",
+    "eslint-config-next": "^13.5.6",
+    "postcss": "^8.4.31",
+    "prettier": "^3.1.0",
+    "tailwindcss": "^3.3.5",
+    "typescript": "^5.2.2"
+  }
+}
